@@ -1,5 +1,5 @@
 #Before running the app you might need to install these libraries
-# streamlit - pip install streamlit
+#streamlit - pip install streamlit
 #tensorflow - pip install tensorflow
 #To run the app use - python -m streamlit run appA.py
 import streamlit as st
