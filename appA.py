@@ -9,6 +9,7 @@ import tensorflow as tf
 from keras.utils import pad_sequences
 
 
+
 #load trained model and tokenizer
 @st.cache_resource #streamlit runs this fucntion only once when the server stats, without it
                    #the app would relead the AI model every time a button is pressed making it laggy.
